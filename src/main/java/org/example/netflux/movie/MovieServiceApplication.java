@@ -1,4 +1,4 @@
-package org.example.movieservice;
+package org.example.netflux.movie;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
